@@ -1,0 +1,13 @@
+{
+  "system_type": "WebApp",
+  "node_count": 1,
+  "expected_nodes": [
+    {
+      "role": "Frontend",
+      "runtime_backend": "Process"
+    }
+  ],
+  "edge_count": 0,
+  "has_data_plan": false,
+  "lifecycle_order": ["Frontend"]
+}

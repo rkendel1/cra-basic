@@ -1,0 +1,12 @@
+{
+  "event_sequence": [
+    { "event_type": "session.created", "required": true },
+    { "event_type": "compile.started", "required": true },
+    { "event_type": "compile.complete", "required": true },
+    { "event_type": "runtime.starting", "required": true },
+    { "event_type": "runtime.ready", "required": true },
+    { "event_type": "url.available", "required": true }
+  ],
+  "expects_healing": false,
+  "expects_failure": false
+}
